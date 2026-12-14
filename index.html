@@ -887,7 +887,7 @@ footer a:hover{color:#fff}
         <table>
           <thead><tr><th>도구</th><th>어디에 저장되나요</th></tr></thead>
           <tbody>
-            <tr><td>렉시오</td><td>웹 버전은 사용하는 분의 구글 계정, 맥 앱은 그 맥 안</td></tr>
+            <tr><td>렉시오</td><td>웹 버전은 사용하는 기기의 브라우저 안, 맥 앱은 그 맥 안</td></tr>
             <tr><td>셰퍼드 데스크</td><td>맥 앱은 그 맥 안, 웹 버전은 사용하는 분의 구글 드라이브</td></tr>
             <tr><td>오늘의 네컷</td><td>촬영한 휴대폰·태블릿 안</td></tr>
             <tr><td>365 기도동행</td><td>설치한 구글 계정의 시트 (교회·교구 공용 계정 권장)</td></tr>
@@ -1043,7 +1043,7 @@ const CONFIG = {
   contactEmail: 'contact@mokyangdesk.com',   // 문의 메일 받을 주소 (mokyangdesk@gmail.com으로 전달됨)
   formEndpoint: 'https://script.google.com/macros/s/AKfycbwNdLDG-OeORJwkKWbBRAlQ0dQv7UnKYDdRDf6V4FLgMDoENwGxwM20NZSptWhmNDfc/exec',   // 문의함 앱스크립트 웹 앱 주소(…/exec). 넣으면 [문의 보내기]가 메일 창 없이 바로 전송됩니다
   deskUrl: '/desk/',                       // 목양 데스크(프로그램 내려받는 곳) 주소
-  news: '성탄 말씀 스탬프 여정 · 신년 말씀 카드 공개',   // 첫 화면 ‘새 소식’ 한 줄 (news.html에 새 글을 올릴 때 함께 바꾸세요)
+  news: '렉시오 1.4 — 설치 없이 웹에서 바로 · 주석·관주 자료실',   // 첫 화면 ‘새 소식’ 한 줄 (news.html에 새 글을 올릴 때 함께 바꾸세요)
   github: 'shepherdsdesk',                  // 별·내려받기 숫자를 가져올 GitHub 계정
   releaseRepos: ['lexio','shepherds-desk'], // 설치 파일(릴리스)을 올리는 저장소 — 새 앱을 릴리스로 올리면 여기에 추가
   usingChurches: 0,                         // 사용 등록 교회 수 (0이면 숨김) — 직접 세어 넣으세요
@@ -1058,10 +1058,10 @@ const CONFIG = {
    url    : 소개 홈페이지 주소 (없으면 '')
    feature: true 면 넓은 카드로 표시 */
 let PROGRAMS = [
-  { id:'lexio', get:['mac','google'], name:'렉시오', en:'Lexio', cat:'word', status:'live', icon:'book-open-text', feature:true,
-    desc:'설교 종류와 구조를 고르고, 본문·문맥·원어·관주를 펼쳐 놓고 설교문을 씁니다. AI와 함께 쓸 수도 있습니다.',
+  { id:'lexio', get:['web','mac'], name:'렉시오', en:'Lexio', cat:'word', status:'live', icon:'book-open-text', feature:true,
+    desc:'설교 종류와 구조를 고르고, 본문·원어·관주·주석을 펼쳐 놓고 설교문을 씁니다. 웹 버전은 설치 없이 바로 열리고, 칼빈·매튜 헨리 주석과 관주는 자료실에서 받습니다.',
     story:'주일·수요·새벽 설교부터 심방·장례·절기 설교까지',
-    tags:['웹앱','맥 앱','사본 만들기'], url:'https://shepherdsdesk.github.io/lexio/' },
+    tags:['웹에서 바로','맥 앱','주석·관주 자료실'], url:'https://shepherdsdesk.github.io/lexio/' },
   { id:'desk', get:['mac','google'], name:'셰퍼드 데스크', en:"Shepherd's Desk", cat:'care', status:'live', icon:'notebook-pen',
     desc:'메모·일정·심방 기록을 한곳에. 성도 한 사람을 기억하도록 돕고, 출퇴근 시간에 하루를 점검해 줍니다.',
     story:'심방 기록·기도제목·사역 일정을 한 책상 위에',
