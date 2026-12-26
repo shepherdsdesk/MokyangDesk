@@ -85,22 +85,22 @@
       "name": "365 기도동행",
       "en": "365 Prayer Companion",
       "cat": "care",
-      "status": "live",
+      "status": "reg",
       "icon": "hand-heart",
       "color": "#a97d27",
       "visible": true,
       "role": "기도제목 창구",
       "head": "끝까지 함께하는 기도",
-      "desc": "성도가 링크나 QR로 기도제목을 올리면, 목회자가 기억하고 기도하며 성도가 원하는 방식으로 찾아갑니다.",
+      "desc": "성도가 링크나 QR로 기도제목을 올리면 말씀 카드를 바로 받고, 담당 목회자와 중보기도팀이 성도가 고른 방식대로 기도하고 연락합니다.",
       "story": "<b>중보기도팀·교구·수험생 기도회</b> 등 기도 사역에",
       "tags": [
         "웹앱",
-        "구글 시트",
-        "QR 접수"
+        "QR 접수",
+        "시연 체험"
       ],
       "page": "/prayer-walk.html",
       "get": [
-        "google"
+        "request"
       ]
     },
     {

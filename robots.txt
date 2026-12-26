@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /admin.html
+Disallow: /pray-demo/
 Allow: /
 
 Sitemap: https://mokyangdesk.com/sitemap.xml
