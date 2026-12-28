@@ -36,8 +36,8 @@
     },
     {
       "id": "desk",
-      "name": "셰퍼드 데스크",
-      "en": "Shepherd's Desk",
+      "name": "목양수첩",
+      "en": "Mokyang Note",
       "cat": "care",
       "status": "live",
       "icon": "notebook-pen",

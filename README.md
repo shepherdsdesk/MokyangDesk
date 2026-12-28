@@ -15,7 +15,7 @@ AI목양지원센터(메인)와 목양 데스크(프로그램 받는 곳) 홈페
 | 도구 | 하는 일 | 바로 가기 |
 |---|---|---|
 | 렉시오 Lexio | 설교 작성 · 성경 연구 | [홈페이지](https://shepherdsdesk.github.io/lexio/) |
-| 셰퍼드 데스크 Shepherd's Desk | 메모 · 일정 · 심방 기록 | [홈페이지](https://shepherdsdesk.github.io/shepherds-desk/) |
+| 목양수첩 Mokyang Note | 메모 · 일정 · 심방 기록 | [홈페이지](https://shepherdsdesk.github.io/shepherds-desk/) |
 | 오늘의 네컷 | 교회 포토부스 | [소개](https://mokyangdesk.com/four-cuts.html) · [포토부스 열기](https://shepherdsdesk.github.io/photobooth/) |
 | 365 기도동행 | 기도제목 창구 | [소개](https://mokyangdesk.com/prayer-walk.html) |
 | 잇다 it,da | 사랑방 주일보고 | [소개](https://mokyangdesk.com/itda.html) · [설치 방법](https://mokyangdesk.com/itda-install.html) · [앱 열기](https://shepherdsdesk.github.io/itda/) |
