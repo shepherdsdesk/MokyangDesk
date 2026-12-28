@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8"><style id="ux-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}:focus-visible{outline:2px solid currentColor;outline-offset:3px}a,button,summary,label[for],[role="button"]{cursor:pointer}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>잇다 설치 설명서 · 목양 데스크</title>
 <link rel="canonical" href="https://mokyangdesk.com/itda-install.html">
 <meta property="og:type" content="article">
@@ -120,7 +120,7 @@ kbd{font:600 13px/1 var(--sans);background:#fff;border:1px solid var(--line);bor
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;background:var(--soft);padding:2px 7px;border-radius:7px}
 
 .note{border-radius:18px;padding:16px 18px;font-size:15.5px;margin-top:16px}
-.note b{display:block;font-weight:800;margin-bottom:2px}
+.note b{display:block;font-weight:800;margin-bottom:2px}.note b:not(:first-child){display:inline;margin:0}
 .note.warn{background:#fff7e6;border:1px solid #f1dfb4}
 .note.tip{background:var(--soft)}
 
@@ -200,6 +200,7 @@ body{background:var(--brand-paper,var(--bg))}
 <link rel="stylesheet" href="/assets/polish.css">
 <link rel="stylesheet" href="/assets/motion.css">
 <script src="/assets/site.js"></script><style>footer .ft{align-items:baseline}footer .ft a{margin:0;color:inherit;text-decoration:none}footer .ft a:hover{text-decoration:underline}footer .ft-fine{flex-basis:100%;font-size:12.5px;opacity:.75}</style>
+<style>.ei{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.note .i .ei{width:1.35em;height:1.35em;vertical-align:middle}h3 .ei{margin-right:.15em}</style>
 </head>
 <body>
 <nav class="nav" aria-label="상단 메뉴"><div class="wrap">
@@ -283,7 +284,7 @@ body{background:var(--brand-paper,var(--bg))}
     <ol class="steps">
       <li><span>4·5단계로 배포하고 admin 링크로 들어가 화면을 둘러봅니다. 체험판에서는 예시 명단만 다룰 수 있고, <b>실제 명단 파일 올리기는 사용키를 넣은 뒤</b> 열립니다.</span></li>
       <li><span>소개 페이지에서 <a data-link="request" href="#">사용 요청</a>을 보내면 교회이름에 맞춘 <b>사용키</b>(예: <code>ITDA-T270110-1A2B3C4D</code>)를 보내 드립니다.</span></li>
-      <li><span>「설정」 탭 교회이름을 <b>사용 요청 때 적은 이름과 똑같이</b> 적고, 메뉴 <b>잇다 → ③ 사용키 넣기</b>에 붙여 넣습니다. (앱 관리자 메뉴의 🔑 사용키 넣기도 됩니다)</span></li>
+      <li><span>「설정」 탭 교회이름을 <b>사용 요청 때 적은 이름과 똑같이</b> 적고, 메뉴 <b>잇다 → ③ 사용키 넣기</b>에 붙여 넣습니다. (앱 관리자 메뉴의 <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 21 9.6-9.6" /><path d="m7.5 15.5 2.3 2.3a1 1 0 0 1 0 1.4l-2.1 2.1a1 1 0 0 1-1.4 0L4 19" /><circle cx="15.5" cy="7.5" r="5.5" /></svg> 사용키 넣기도 됩니다)</span></li>
       <li><span>메뉴 <b>잇다 → ⑤ 체험 데이터(열두 제자) 지우기</b>를 누르고, 「사용자」 탭에 본인을 넣습니다.</span></li>
     </ol>
     <table class="tbl">
@@ -301,7 +302,7 @@ body{background:var(--brand-paper,var(--bg))}
     <ol class="steps">
       <li><span>시트 메뉴 <b>확장 프로그램 → Apps Script</b>를 누릅니다.
         <figure class="shot"><a href="img/install/10-ext-menu.png" target="_blank" rel="noopener" title="크게 보기"><img src="img/install/10-ext-menu.png" alt="확장 프로그램 메뉴의 Apps Script" loading="lazy"></a></figure></span></li>
-      <li><span>오른쪽 위 파란 <b>배포</b> → <b>새 배포</b>를 누르고, 「유형 선택」 옆 <b>톱니바퀴 ⚙ → 웹 앱</b>을 고릅니다.
+      <li><span>오른쪽 위 파란 <b>배포</b> → <b>새 배포</b>를 누르고, 「유형 선택」 옆 <b>톱니바퀴 <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /><circle cx="12" cy="12" r="3" /></svg> → 웹 앱</b>을 고릅니다.
         <figure class="shot"><a href="img/install/13-webapp-type.png" target="_blank" rel="noopener" title="크게 보기"><img src="img/install/13-webapp-type.png" alt="톱니바퀴를 눌러 웹 앱 선택" loading="lazy"></a></figure></span></li>
       <li><span>아래처럼 설정하고 <b>배포</b>를 누릅니다.
         <span class="tbl-mini" style="display:block;margin-top:10px">
@@ -324,14 +325,14 @@ body{background:var(--brand-paper,var(--bg))}
       <li><span>안내 창에 <b>내 개인 링크</b>가 나옵니다. 사용자 탭의 「개인링크」 칸에도 들어 있습니다. 카카오톡 「나와의 채팅」으로 보내 휴대폰에서 엽니다.</span></li>
       <li><span>로그인 없이 바로 <b>교구 현황</b>이 열립니다. 안내에 따라 <b>홈 화면에 추가</b>해 두세요.</span></li>
     </ol>
-    <div class="note warn"><b>개인 링크는 비밀번호와 같습니다</b>다른 사람에게 보내지 마세요. 링크가 퍼졌거나 휴대폰을 바꿨다면, 명단 관리에서 이름을 눌러 <b>🔄 링크 새로 만들기</b>를 하면 예전 링크가 막힙니다.</div>
+    <div class="note warn"><b>개인 링크는 비밀번호와 같습니다</b>다른 사람에게 보내지 마세요. 링크가 퍼졌거나 휴대폰을 바꿨다면, 명단 관리에서 이름을 눌러 <b><svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg> 링크 새로 만들기</b>를 하면 예전 링크가 막힙니다.</div>
   </section>
 
   <section class="step-sec" id="s6">
     <h2><span class="no">6</span>교구 명단 올리기</h2>
     <p>교회 시스템에서 교구 명단을 엑셀로 내려받아 <b>그대로</b> 올립니다. 칸 순서나 맨 위 제목 줄은 맞추지 않아도 됩니다.</p>
     <ol class="steps">
-      <li><span>앱에서 <b>명단 관리 → 📤 파일 선택</b>을 누르고 명단 파일을 고릅니다. (PC에서 앱을 열어 올리면 편합니다)</span></li>
+      <li><span>앱에서 <b>명단 관리 → <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12" /><path d="m17 8-5-5-5 5" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></svg> 파일 선택</b>을 누르고 명단 파일을 고릅니다. (PC에서 앱을 열어 올리면 편합니다)</span></li>
       <li><span>미리 보기에서 마을·사랑방별 인원, <b>★ 사랑방장</b>, <b>✝ 교구목사</b>가 맞는지 확인합니다.</span></li>
       <li><span><b>추가·갱신</b>을 고르고 <b>반영하기</b>를 누릅니다.</span></li>
     </ol>
@@ -348,7 +349,7 @@ body{background:var(--brand-paper,var(--bg))}
   <section class="step-sec" id="s7">
     <h2><span class="no">7</span>사랑방장에게 링크 보내기</h2>
     <ol class="steps">
-      <li><span>명단 관리의 <b>🔗 사랑방장 링크 → 전체 복사</b>를 눌러 사랑방장 단톡방에 붙여 넣습니다. 마을을 고르고 누르면 그 마을 링크만 복사됩니다.</span></li>
+      <li><span>명단 관리의 <b><svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg> 사랑방장 링크 → 전체 복사</b>를 눌러 사랑방장 단톡방에 붙여 넣습니다. 마을을 고르고 누르면 그 마을 링크만 복사됩니다.</span></li>
       <li><span>사랑방장은 자기 이름 아래 링크를 누르면 <b>로그인 없이</b> 자기 사랑방 보고 화면이 열립니다.</span></li>
       <li><span>처음 한 번만 홈 화면에 추가하면, 다음 주부터는 아이콘만 누르면 됩니다.</span></li>
     </ol>
@@ -365,14 +366,14 @@ body{background:var(--brand-paper,var(--bg))}
     <h2><span class="no">8</span>주일마다 이렇게</h2>
     <table class="tbl">
       <tr><th>누가</th><th>하는 일</th></tr>
-      <tr><td>사랑방장</td><td>예배·사랑방 출석 체크 → 새가족 → 기도제목과 부탁(📞 심방전화 · 🙏 기도부탁 · 🏠 심방부탁) → 제출</td></tr>
+      <tr><td>사랑방장</td><td>예배·사랑방 출석 체크 → 새가족 → 기도제목과 부탁(<svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> 심방전화 · <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" /><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95" /><path d="m2 15 6 6" /><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91" /></svg> 기도부탁 · <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg> 심방부탁) → 제출</td></tr>
       <tr><td>교구 목회자</td><td>교구 현황에서 마을을 고르고 <b>✓ 제출 / 미제출</b> 확인 → 부탁마다 <b>확인했어요 · 전화 · 문자</b> → 사랑방에 <b>코멘트</b></td></tr>
-      <tr><td>보고</td><td><b>📋 교구 주일 보고 복사</b>로 담임목사님·교역자 단톡방에 붙여 넣기</td></tr>
+      <tr><td>보고</td><td><b><svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></svg> 교구 주일 보고 복사</b>로 담임목사님·교역자 단톡방에 붙여 넣기</td></tr>
       <tr><td>돌봄</td><td><b>장기 결석</b>(3주 이상) 성도에게 전화·안부 문자 → 부탁은 <b>전화함·심방함·기도함</b>으로 기록 → <b>연간 현황</b>에서 1년 추이와 처리 기록 보기</td></tr>
     </table>
     <div class="note tip"><b>주일 저녁 미제출 알림 메일</b>시트 메뉴 <b>잇다 → ⑥ 주일 미제출 알림 메일 켜기·끄기</b>를 누르고 시각(예: 18)과 받을 메일을 넣으면, 매주 주일 그 시각에 보고를 내지 않은 사랑방 목록이 메일로 옵니다. 처음 켤 때 구글이 메일 보내기 권한을 한 번 더 묻습니다.</div>
     <div class="note tip"><b>사랑방장을 위한 편의</b>출석 체크의 <b>「지난주처럼」</b>을 누르면 지난주 출석이 채워집니다. 오른쪽 위 이름 → <b>글자 크게 보기</b>로 글씨를 키울 수 있습니다.</div>
-    <div class="note tip"><b>상황별 문자 · 셰퍼드 데스크 자료</b>✉️ 문자를 누르면 기도제목에 맞는 위로·축하 문안에 말씀과 문자예화를 붙여 줍니다. 「문자자료」 탭에 <code>상황 | 제목 | 본문 | 말씀 | 예화</code>로 우리 교회 문안을 넣으면 먼저 나옵니다.</div>
+    <div class="note tip"><b>상황별 문자 · 셰퍼드 데스크 자료</b><svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg> 문자를 누르면 기도제목에 맞는 위로·축하 문안에 말씀과 문자예화를 붙여 줍니다. 「문자자료」 탭에 <code>상황 | 제목 | 본문 | 말씀 | 예화</code>로 우리 교회 문안을 넣으면 먼저 나옵니다.</div>
   </section>
 
   <section class="step-sec" id="s9">
@@ -381,7 +382,7 @@ body{background:var(--brand-paper,var(--bg))}
     <ol class="steps">
       <li><span><a data-link="code" href="#">GitHub의 Code.gs</a>를 열어 내용을 모두 복사합니다.</span></li>
       <li><span>Apps Script에서 <code>Code.gs</code>의 내용을 모두 지우고(<kbd>Ctrl A</kbd> → <kbd>Delete</kbd>) 붙여 넣은 뒤 저장합니다.</span></li>
-      <li><span><b>배포 → 배포 관리 → ✏ 수정 → 버전: 새 버전 → 배포</b>를 누릅니다.</span></li>
+      <li><span><b>배포 → 배포 관리 → <svg class="ei" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg> 수정 → 버전: 새 버전 → 배포</b>를 누릅니다.</span></li>
     </ol>
     <div class="note warn"><b>「새 배포」를 누르지 마세요</b>「새 배포」를 하면 서버 주소가 바뀌어서, 이미 보낸 사랑방장 링크가 모두 작동하지 않습니다. 반드시 「배포 관리 → 수정」으로 올려 주세요.</div>
   </section>

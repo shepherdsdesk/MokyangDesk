@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><style id="ux-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}:focus-visible{outline:2px solid currentColor;outline-offset:3px}a,button,summary,label[for],[role="button"]{cursor:pointer}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI목양지원센터 · 목양 데스크</title>
 <meta name="description" content="목회 현장에서 만든 AI 목양 도구를 나누고, 교회 맞춤 개발과 AI 목양 세미나로 목회자를 돕습니다.">
@@ -483,7 +483,7 @@ footer a:hover{color:#fff}
 /* ── 새 소식 배너 ── */
 .pill.news{max-width:100%}
 .pill.news .nb{font-weight:800;color:var(--ink);white-space:nowrap}
-.pill.news .nt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pill.news .nt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}@media (max-width:480px){.pill.news{height:auto;min-height:36px;padding-top:7px;padding-bottom:7px;border-radius:18px}.pill.news .nt{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.45}}
 /* ── 숫자 띠 (GitHub 실시간) ── */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:760px;margin:44px auto 0;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.85);overflow:hidden}
 .stats[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr));max-width:600px}
