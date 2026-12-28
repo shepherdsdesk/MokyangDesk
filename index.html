@@ -1078,7 +1078,7 @@ const CONFIG = {
    url    : 소개 홈페이지 주소 (없으면 '')
    feature: true 면 넓은 카드로 표시 */
 let PROGRAMS = [
-  { id:'lexio', get:['web','mac'], name:'렉시오', en:'Lexio', cat:'word', status:'live', icon:'book-open-text', feature:true,
+  { id:'lexio', get:['web','mac'], name:'렉시오', en:'Lexio', cat:'word', status:'live', icon:'book-open-text', logo:'/img/lexio.svg', feature:true,
     desc:'설교 종류와 구조를 고르고, 본문·원어·관주·주석을 펼쳐 놓고 설교문을 씁니다. 웹 버전은 설치 없이 바로 열리고, 칼빈·매튜 헨리 주석과 관주는 자료실에서 받습니다.',
     story:'주일·수요·새벽 설교부터 심방·장례·절기 설교까지',
     tags:['웹에서 바로','맥 앱','주석·관주 자료실'], url:'https://shepherdsdesk.github.io/lexio/' },
@@ -1090,7 +1090,7 @@ let PROGRAMS = [
     desc:'태블릿 하나로 여는 교회 포토부스. 네 컷 사진을 행사 이름과 말씀이 담긴 한 장으로 인화해 나눕니다.',
     story:'<b>새가족 환영회·수련회·성경학교·소그룹 모임</b>에 잘 어울림',
     tags:['태블릿','바로 인화','프레임 맞춤'], url:'https://shepherdsdesk.github.io/photobooth/' },
-  { id:'prayer', get:['request'], name:'365 기도동행', en:'365 Prayer Companion', cat:'care', status:'reg', icon:'hand-heart',
+  { id:'prayer', get:['request'], name:'365 기도동행', en:'365 Prayer Companion', cat:'care', status:'reg', icon:'hand-heart', logo:'/img/pray.png',
     desc:'성도가 링크나 QR로 기도제목을 올리면 말씀 카드를 바로 받고, 담당 목회자와 중보기도팀이 성도가 고른 방식대로 기도하고 연락합니다.',
     story:'<b>중보기도팀·교구·수험생 기도회</b> 등 기도 사역에',
     tags:['웹앱','QR 접수','시연 체험'], url:'' },
@@ -1350,7 +1350,7 @@ if (CONFIG.formEndpoint) document.getElementById('f-note').textContent = '‘문
   const sel = document.getElementById('f-topic'); if ([...sel.options].some(o=>o.value===q)) sel.value = q;
   if (q === '잇다') document.getElementById('f-msg').value = '■ 교회이름(교구) — 시트 [설정] 교회이름과 똑같이:\n■ 사랑방(소그룹) 수 / 성도 수:\n■ 체험판 사용 여부: 예 / 아니요\n■ 하고 싶은 말:\n';
 })();
-document.getElementById('yr').textContent = new Date().getFullYear();
+const yrEl=document.getElementById('yr'); if(yrEl) yrEl.textContent = new Date().getFullYear();
 document.querySelectorAll('[data-desk]').forEach(a=>a.setAttribute('href',CONFIG.deskUrl));
 function renderAll(){ renderNews(); renderWindow(); renderStat(); renderSeg(); renderPrograms(); renderHowto(); renderFooter(); bindTopics(); paintIcons(); if(document.getElementById('stats')) paintStats(window.__gh||null); }
 loadStats();
