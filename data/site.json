@@ -56,7 +56,8 @@
       "get": [
         "mac",
         "google"
-      ]
+      ],
+      "logo": "/img/desk.png"
     },
     {
       "id": "nekeot",
@@ -79,7 +80,8 @@
       "page": "/four-cuts.html",
       "get": [
         "web"
-      ]
+      ],
+      "logo": "/img/nekeot.png"
     },
     {
       "id": "prayer",
@@ -126,7 +128,8 @@
       "page": "/itda.html",
       "get": [
         "request"
-      ]
+      ],
+      "logo": "/img/itda.png"
     },
     {
       "id": "care",
@@ -191,7 +194,8 @@
         "TV 현황판",
         "홈 화면 설치"
       ],
-      "page": "/shuttle.html"
+      "page": "/shuttle.html",
+      "logo": "/img/shuttle.png"
     },
     {
       "id": "vacation",
@@ -295,6 +299,175 @@
       "get": [
         "web"
       ]
+    },
+    {
+      "id": "saegim",
+      "name": "새김",
+      "en": "Inscribe",
+      "cat": "word",
+      "status": "case",
+      "icon": "book-marked",
+      "color": "#a33a32",
+      "visible": true,
+      "role": "성경 암송",
+      "head": "말씀을 마음에 새기는 암송",
+      "desc": "듀오링고처럼 쉬운 단계부터 말씀을 외우고, 잊을 때쯤 다시 복습합니다. 예배당 TV에서 사랑방끼리 말씀 대전도 엽니다.",
+      "story": "<b>성도·교회학교·사랑방</b>이 함께 외우는 말씀",
+      "tags": [
+        "웹앱",
+        "TV 대전",
+        "진도 리포트"
+      ],
+      "page": "/saegim.html",
+      "logo": "/img/saegim.png"
+    },
+    {
+      "id": "worship",
+      "name": "찬송가 반주기",
+      "en": "Worship Studio",
+      "cat": "event",
+      "status": "live",
+      "icon": "mic",
+      "color": "#1f6f6a",
+      "visible": true,
+      "role": "예배 반주",
+      "head": "반주자가 없는 예배에서도",
+      "desc": "새찬송가를 번호로 찾아 예배 순서대로 반주를 틀고, 가사와 악보를 외부 화면에 띄웁니다. 멜로디만 있는 곡은 4부 반주로 만들어 줍니다.",
+      "story": "<b>새벽기도·소그룹·심방 예배</b>의 반주를",
+      "tags": [
+        "웹앱",
+        "외부 화면",
+        "MIDI·악보"
+      ],
+      "page": "/worship-studio.html",
+      "get": [
+        "web"
+      ],
+      "logo": "/img/worship.svg"
+    },
+    {
+      "id": "soundcue",
+      "name": "사운드 큐",
+      "en": "Sound Cue",
+      "cat": "event",
+      "status": "live",
+      "icon": "mic",
+      "color": "#315fce",
+      "visible": true,
+      "role": "행사 음향",
+      "head": "버튼 하나로 여는 행사 음악",
+      "desc": "등장, 박수, 축하, 시상 음악과 효과음을 큰 버튼으로 틀고, 행사 순서대로 큐시트를 짜 둡니다.",
+      "story": "<b>성탄 발표회·체육대회·수련회</b> 음향을",
+      "tags": [
+        "웹앱",
+        "큐시트",
+        "홈 화면 설치"
+      ],
+      "page": "/sound-cue.html",
+      "get": [
+        "web"
+      ],
+      "logo": "/img/soundcue.svg"
+    },
+    {
+      "id": "dawn",
+      "name": "새벽기도 일정표",
+      "en": "Dawn Prayer Schedule",
+      "cat": "admin",
+      "status": "case",
+      "icon": "sun",
+      "color": "#3b5b8c",
+      "visible": true,
+      "role": "새벽기도 일정",
+      "head": "한 해 새벽기도를 한 표에",
+      "desc": "설교자, 본문, 제목, 시리즈, 찬송을 주차별 한 표에 정리하고, 교역자들이 맡은 칸을 채우면 함께 저장됩니다.",
+      "story": "<b>교역자실</b>이 함께 채우는 일정표",
+      "tags": [
+        "웹앱",
+        "자동 저장",
+        "인쇄"
+      ],
+      "page": "/dawn-schedule.html"
+    },
+    {
+      "id": "signage",
+      "name": "교회 TV 사이니지",
+      "en": "Signage Studio",
+      "cat": "admin",
+      "status": "case",
+      "icon": "tv",
+      "color": "#5a4b8a",
+      "visible": true,
+      "role": "로비 TV",
+      "head": "로비 TV에 교회 소식과 기도를",
+      "desc": "세로형 TV에 교회 소식 사진과 중보기도 콘텐츠를 번갈아 띄웁니다. 사무실에서 올리면 TV에 바로 반영됩니다.",
+      "story": "<b>로비·복도 TV</b>를 교회 게시판으로",
+      "tags": [
+        "웹앱",
+        "TV",
+        "무료 운영"
+      ],
+      "page": "/signage.html"
+    },
+    {
+      "id": "office",
+      "name": "사무실 보드",
+      "en": "Office Board",
+      "cat": "admin",
+      "status": "case",
+      "icon": "layout-grid",
+      "color": "#2f6b5a",
+      "visible": true,
+      "role": "개인 상황판",
+      "head": "고개만 들면 오늘이 보이도록",
+      "desc": "사무실 TV에 오늘 일정과 할 일, 기억할 성도를 띄우고, 아이패드 펜슬 메모를 함께 보여 줍니다.",
+      "story": "<b>목회자 사무실</b>의 개인 상황판",
+      "tags": [
+        "웹앱",
+        "TV",
+        "펜슬 메모"
+      ],
+      "page": "/office-board.html"
+    },
+    {
+      "id": "garden",
+      "name": "기도의 정원",
+      "en": "Prayer Garden",
+      "cat": "care",
+      "status": "case",
+      "icon": "hand-helping",
+      "color": "#4f7a3a",
+      "visible": true,
+      "role": "기도 카드 TV",
+      "head": "함께 기도하는 정원",
+      "desc": "성도가 쓴 기도 카드 가운데 관리자가 승인한 카드만 계절 배경과 함께 예배당 TV에 띄웁니다.",
+      "story": "<b>예배당·로비</b>에 펼치는 기도",
+      "tags": [
+        "웹앱",
+        "관리자 승인",
+        "TV"
+      ],
+      "page": "/prayer-garden.html"
+    },
+    {
+      "id": "faith",
+      "name": "믿음 문답",
+      "en": "Faith Q&A",
+      "cat": "word",
+      "status": "case",
+      "icon": "church",
+      "color": "#5b4a8a",
+      "visible": true,
+      "role": "세례·입교 교육",
+      "head": "자기 말로 고백하는 믿음",
+      "desc": "학습, 세례, 유아세례, 입교 교육을 공부하기, 시험 보기, 목회자 문답의 세 걸음으로 돕습니다.",
+      "story": "<b>세례·입교 교육</b>을 맡은 목회자에게",
+      "tags": [
+        "웹앱",
+        "네 과정",
+        "화면 연결"
+      ],
+      "page": "/faith-qa.html"
     }
   ]
 }

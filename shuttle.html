@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><style id="ux-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}:focus-visible{outline:2px solid currentColor;outline-offset:3px}a,button,summary,label[for],[role="button"]{cursor:pointer}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8"><style id="ux-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}:focus-visible{outline:2px solid currentColor;outline-offset:3px}a,button,summary,label[for],[role="button"]{cursor:pointer}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}.app.logo{background:none;border:0;padding:0;overflow:hidden}
+.app.logo img{width:100%;height:100%;display:block}
+</style><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>교회 셔틀버스 · 목양 데스크</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -198,7 +200,7 @@ body{background:var(--brand-paper,var(--bg))}
 <header class="hero">
   <div class="wrap">
     <div>
-      <div class="app"><i data-i="bus"></i></div>
+      <div class="app logo"><img src="/img/shuttle.png" alt=""></div>
       <h1>교회 셔틀버스</h1>
       <span class="en">실시간 셔틀 안내</span>
       <p class="lead">정류장에서 “버스가 지금 어디쯤 왔을까?” 하며 기다리지 않도록. 셔틀버스가 <b>지금 어디를 지나고 있는지, 언제 도착하는지</b> 성도님 휴대폰과 로비 TV에 바로 알려 드립니다.</p>
