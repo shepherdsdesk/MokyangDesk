@@ -158,8 +158,10 @@ a.pill:hover .tag .lucide{transform:translateX(2px)}
 .win-body{display:grid;grid-template-columns:210px 1fr;min-height:380px}
 .win-side{border-right:1px solid var(--line);padding:18px 12px;background:#FCFDFE}
 .win-side p{font-size:11px;font-weight:700;color:var(--faint);letter-spacing:.08em;padding:6px 10px}
-.win-side a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;font-size:13.5px;font-weight:600;color:var(--text)}
-.win-side a.on{background:var(--blue-soft);color:var(--blue)}
+.win-side button{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;border:0;border-radius:10px;background:none;font:inherit;font-size:13.5px;font-weight:600;color:var(--text);text-align:left;cursor:pointer;transition:background .15s,color .15s}
+.win-side button:hover{background:var(--surface-2)}
+.win-side button.on{background:var(--blue-soft);color:var(--blue)}
+.win-side button:focus-visible{outline:2px solid var(--blue-2);outline-offset:1px}
 .win-side .lucide{width:16px;height:16px}
 .win-main{padding:24px 26px 0}
 .win-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
@@ -640,11 +642,11 @@ footer a:hover{color:#fff}
       <div class="win-body">
         <aside class="win-side">
           <p>MOKYANG DESK</p>
-          <a class="on"><i data-lucide="layout-grid"></i>프로그램 마당</a>
-          <a><i data-lucide="book-open-text"></i>말씀·설교</a>
-          <a><i data-lucide="heart-handshake"></i>목양·돌봄</a>
-          <a><i data-lucide="party-popper"></i>행사·공동체</a>
-          <a><i data-lucide="wand-sparkles"></i>우리 교회 맞춤</a>
+          <button type="button" class="on" data-wcat="all"><i data-lucide="layout-grid"></i>프로그램 마당</button>
+          <button type="button" data-wcat="word"><i data-lucide="book-open-text"></i>말씀·설교</button>
+          <button type="button" data-wcat="care"><i data-lucide="heart-handshake"></i>목양·돌봄</button>
+          <button type="button" data-wcat="event"><i data-lucide="party-popper"></i>행사·공동체</button>
+          <button type="button" data-wcat="custom"><i data-lucide="wand-sparkles"></i>우리 교회 맞춤</button>
         </aside>
         <div class="win-main">
           <div class="win-head"><b>함께 쓰는 목양 도구</b><span id="win-count"></span></div>
@@ -1193,7 +1195,35 @@ async function loadStats(){
 }
 
 /* hero window */
+let WIN_CAT = 'all';
+const wcard = p => `
+    <a class="wcard" href="${canGet(p)?CONFIG.deskUrl+'#'+p.id:'#'+p.id}">
+      <div class="ico" style="${tone(p)}">${pic(p)}</div>
+      <b>${p.name}</b><small>${CAT_NAME[p.cat]}</small>
+      <div class="row">${chip(p.status)}</div>
+    </a>`;
 function renderWindow(){
+  document.querySelectorAll('.win-side [data-wcat]').forEach(b=>b.classList.toggle('on', b.dataset.wcat===WIN_CAT));
+  const grid = document.getElementById('win-grid'), count = document.getElementById('win-count');
+  if (WIN_CAT==='custom'){
+    grid.innerHTML = [
+      ['wand-sparkles','우리 교회 맞춤 지원','교회 상황에 맞게 고치기','/support.html','background:var(--gold-soft);color:var(--gold-2)'],
+      ['mail','맞춤 요청 보내기','필요를 듣고 비용 협의','#contact','background:var(--blue-soft);color:var(--blue)'],
+      ['graduation-cap','AI 목양 세미나','목회자·교사 특강과 실습','#contact','background:var(--indigo-soft);color:var(--indigo)'],
+    ].map(([ic,b,sm,href,st])=>`
+    <a class="wcard" href="${href}">
+      <div class="ico" style="${st}">${icon(ic)}</div>
+      <b>${b}</b><small>${sm}</small>
+    </a>`).join('');
+    count.textContent = '교회 맞춤 개발 · 세미나';
+    paintIcons(); return;
+  }
+  if (WIN_CAT!=='all'){
+    const list = PROGRAMS.filter(p=>p.cat===WIN_CAT).sort((a,b)=>(a.status==='dev')-(b.status==='dev'));
+    grid.innerHTML = list.slice(0,6).map(wcard).join('') || '<p style="color:var(--muted);font-size:14px">준비 중입니다.</p>';
+    count.textContent = `${CAT_NAME[WIN_CAT]} ${list.length}개`;
+    paintIcons(); return;
+  }
   const ready = PROGRAMS.filter(p=>p.status!=='dev'), dev = PROGRAMS.filter(p=>p.status==='dev');
   document.getElementById('win-grid').innerHTML = ready.slice(0, dev.length?5:6).map(p=>`
     <a class="wcard" href="${canGet(p)?CONFIG.deskUrl+'#'+p.id:'#'+p.id}">
@@ -1352,6 +1382,7 @@ if (CONFIG.formEndpoint) document.getElementById('f-note').textContent = '‘문
 })();
 const yrEl=document.getElementById('yr'); if(yrEl) yrEl.textContent = new Date().getFullYear();
 document.querySelectorAll('[data-desk]').forEach(a=>a.setAttribute('href',CONFIG.deskUrl));
+document.querySelectorAll('.win-side [data-wcat]').forEach(b=>b.addEventListener('click',()=>{ WIN_CAT=b.dataset.wcat; renderWindow(); }));
 function renderAll(){ renderNews(); renderWindow(); renderStat(); renderSeg(); renderPrograms(); renderHowto(); renderFooter(); bindTopics(); paintIcons(); if(document.getElementById('stats')) paintStats(window.__gh||null); }
 loadStats();
 renderAll();
