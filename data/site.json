@@ -245,7 +245,7 @@
       "status": "case",
       "icon": "stamp",
       "color": "#8b3a3a",
-      "visible": true,
+      "visible": false,
       "role": "절기 행사",
       "head": "교회 곳곳을 걷는 성탄 순례",
       "desc": "교회 곳곳을 순례하며 QR과 숫자로 스탬프를 모으고, 마지막 장소에서 기도를 봉헌하는 절기 행사 웹앱입니다.",
